@@ -6,7 +6,7 @@
 
     --cm-surface: #ffffff;
     --cm-surface-subtle: #f8fafc;
-    --cm-surface-glass: rgba(255, 255, 255, 0.86);
+    --cm-surface-glass: rgba(255, 255, 255, 0.88);
     --cm-border: rgba(15, 23, 42, 0.09);
     --cm-border-strong: #cbd5e1;
 
@@ -117,7 +117,7 @@ body {
     height: 3px;
     border-radius: 18px 18px 0 0;
     background: linear-gradient(90deg, var(--cm-primary-2), #6366f1, #06b6d4);
-    opacity: 0.55;
+    opacity: 0.6;
     pointer-events: none;
 }
 
